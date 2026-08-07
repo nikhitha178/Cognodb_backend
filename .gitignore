@@ -1,0 +1,10 @@
+# Environment variables & secrets
+.env
+
+# Large dataset files
+*.csv
+
+# Python cache files
+__pycache__/
+*.pyc
+.pytest_cache/
